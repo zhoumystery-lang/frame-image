@@ -1,0 +1,8 @@
+{
+  "name": "帧影 · 电影猜谜",
+  "description": "纯静态离线可用的经典中英文电影台词猜谜游戏，收录 60 部影史名作与 240 条双语台词，支持 GitHub Pages 直接部署。",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

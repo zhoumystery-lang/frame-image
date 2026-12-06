@@ -1,0 +1,73 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Noto Serif SC", "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Noto Sans SC", "DM Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-cinema-bg: #0B0B0D;
+  --color-cinema-surface: #131317;
+  --color-cinema-elevated: #1A1A20;
+  --color-cinema-ink: #F5F2EB;
+  --color-cinema-muted: #9B9890;
+  --color-cinema-subtle: #66635C;
+  --color-cinema-gold: #E5A93C;
+  --color-cinema-gold-hover: #F0BC5A;
+}
+
+@layer base {
+  html {
+    background-color: #0B0B0D;
+    color: #F5F2EB;
+    font-family: var(--font-sans);
+    letter-spacing: 0.01em;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background-color: #0B0B0D;
+    color: #F5F2EB;
+    overflow-x: hidden;
+  }
+
+  button,
+  [role="button"] {
+    cursor: pointer;
+  }
+
+  :focus-visible {
+    outline: 2px solid #E5A93C;
+    outline-offset: 2px;
+  }
+}
+
+.font-display-serif {
+  font-family: var(--font-display);
+  text-wrap: balance;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Subtle 35mm film grain overlay for the cinema screening frame only */
+.cinema-vignette {
+  background: radial-gradient(
+    ellipse at center,
+    rgba(0, 0, 0, 0) 58%,
+    rgba(0, 0, 0, 0.42) 100%
+  );
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
